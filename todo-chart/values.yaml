@@ -1,0 +1,12 @@
+namespace: todo-app
+
+image:
+  tag: latest
+
+backend:
+  replicas: 1
+  image: image-registry.openshift-image-registry.svc:5000/todo-app/todo-backend
+
+frontend:
+  replicas: 1
+  image: image-registry.openshift-image-registry.svc:5000/todo-app/todo-frontend
